@@ -1,0 +1,12 @@
+# data / large artifacts
+*.csv
+*.zip
+*.pkl
+*.twbx
+*.pbix
+*.xlsx
+~$*
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
